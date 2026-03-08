@@ -1,0 +1,77 @@
+{
+  "protocolVersion": "0.2.9",
+  "name": "A2APOACHER Sourcing Agent",
+  "description": "An AI-powered candidate sourcing agent that extracts job requirements, searches GitHub for matching developers, and evaluates their open-source contributions to find top talent.",
+  "url": "http://localhost:5000/",
+  "preferredTransport": "JSONRPC",
+  "provider": {
+    "organization": "Nasiko AI Projects",
+    "url": "https://github.com/ashishsharma/nasiko"
+  },
+  "iconUrl": "http://localhost:5000/icon.png",
+  "version": "1.0.0",
+  "documentationUrl": "http://localhost:5000/docs",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": true,
+    "chat_agent": true
+  },
+  "securitySchemes": {},
+  "security": [],
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "source-candidates",
+      "name": "Source GitHub Candidates",
+      "description": "Extracts mandatory skills from a job description, searches GitHub for developers in a target location, and returns a capability-scored list of top candidates.",
+      "tags": [
+        "sourcing",
+        "recruiting",
+        "github",
+        "hr",
+        "talent"
+      ],
+      "examples": [
+        "Find the top 10 machine learning engineers in India based on this JD...",
+        "Source React developers in London with experience in TypeScript."
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "evaluate-github-profile",
+      "name": "Evaluate GitHub Profile",
+      "description": "Calculates a capability score for a specific GitHub user based on their repository stars and forks.",
+      "tags": [
+        "evaluation",
+        "github",
+        "scoring",
+        "developer"
+      ],
+      "examples": [
+        "Evaluate the GitHub capability score for username 'torvalds'",
+        "Score this developer's open-source contributions."
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    }
+  ],
+  "supportsAuthenticatedExtendedCard": false,
+  "signatures": []
+}

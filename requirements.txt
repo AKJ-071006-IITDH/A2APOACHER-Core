@@ -1,0 +1,8 @@
+langgraph
+langchain-openai
+langchain-core
+pydantic
+requests
+python-dotenv
+fastapi>=0.109.0
+uvicorn>=0.27.0
